@@ -1,0 +1,185 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Professional Resume Builder</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+    <div>
+        <h1>Resume Builder</h1>
+        <p>Create your professional resume easily</p>
+    </div>
+</header>
+
+<main class="container">
+
+    <!-- FORM SECTION -->
+    <section class="form-section">
+
+        <h2>Enter Your Details</h2>
+
+        <form id="resumeForm">
+
+            <h3>Personal Information</h3>
+
+            <label>Full Name</label>
+            <input type="text" id="name" placeholder="Enter your name" required>
+
+            <label>Email Address</label>
+            <input type="email" id="email" placeholder="example@gmail.com">
+
+            <label>Phone Number</label>
+            <input type="tel" id="phone" placeholder="Enter phone number">
+
+            <label>Address</label>
+            <input type="text" id="address" placeholder="Your address">
+
+            <label>LinkedIn Profile</label>
+            <input type="url" id="linkedin" placeholder="LinkedIn URL">
+
+            <label>GitHub Profile</label>
+            <input type="url" id="github" placeholder="GitHub URL">
+
+            <label>Profile Photo</label>
+            <input type="file" id="photo" accept="image/*">
+
+            <h3>Career Objective</h3>
+
+            <textarea id="objective"
+                placeholder="Write your career objective"></textarea>
+
+            <h3>Education Details</h3>
+
+            <div id="educationFields"></div>
+
+            <button type="button" class="add-btn"
+                id="addEducation">+ Add Education</button>
+
+            <h3>Skills</h3>
+
+            <input type="text" id="skills"
+                placeholder="HTML, CSS, JavaScript, Python">
+
+            <h3>Work Experience</h3>
+
+            <div id="experienceFields"></div>
+
+            <button type="button" class="add-btn"
+                id="addExperience">+ Add Experience</button>
+
+            <h3>Projects</h3>
+
+            <div id="projectFields"></div>
+
+            <button type="button" class="add-btn"
+                id="addProject">+ Add Project</button>
+
+            <h3>Achievements</h3>
+
+            <textarea id="achievements"
+                placeholder="Enter your achievements"></textarea>
+
+            <div class="action-buttons">
+                <button type="submit" class="save-btn">
+                    Save Resume
+                </button>
+
+                <button type="button" id="printBtn" class="print-btn">
+                    Download / Print PDF
+                </button>
+            </div>
+
+            <p id="statusMessage" aria-live="polite"></p>
+
+        </form>
+    </section>
+
+    <!-- PREVIEW SECTION -->
+    <section class="preview-section">
+
+        <h2>Resume Preview</h2>
+
+        <div id="resumePreview" class="resume-paper">
+
+            <div class="resume-header">
+
+                <img id="previewPhoto"
+                    class="profile-photo"
+                    alt="Profile photo"
+                    hidden>
+
+                <div>
+                    <h1 id="previewName">Your Name</h1>
+
+                    <p id="previewContact">
+                        Email | Phone | Address
+                    </p>
+
+                    <p id="previewLinks"></p>
+                </div>
+
+            </div>
+
+            <div class="resume-content">
+
+                <section>
+                    <h2>CAREER OBJECTIVE</h2>
+                    <p id="previewObjective">
+                        Your career objective will appear here.
+                    </p>
+                </section>
+
+                <section>
+                    <h2>EDUCATION</h2>
+                    <div id="previewEducation">
+                        Add your education details.
+                    </div>
+                </section>
+
+                <section>
+                    <h2>TECHNICAL SKILLS</h2>
+                    <p id="previewSkills">
+                        Your skills will appear here.
+                    </p>
+                </section>
+
+                <section>
+                    <h2>WORK EXPERIENCE</h2>
+                    <div id="previewExperience">
+                        Add your experience.
+                    </div>
+                </section>
+
+                <section>
+                    <h2>PROJECTS</h2>
+                    <div id="previewProjects">
+                        Add your projects.
+                    </div>
+                </section>
+
+                <section>
+                    <h2>ACHIEVEMENTS</h2>
+                    <p id="previewAchievements">
+                        Your achievements will appear here.
+                    </p>
+                </section>
+
+            </div>
+        </div>
+
+    </section>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
